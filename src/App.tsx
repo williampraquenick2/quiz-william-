@@ -495,7 +495,7 @@ export default function App() {
               </div>
 
               <a
-                href={`https://wa.me/55?text=${encodeURIComponent("William, fiz o quiz e quero aprender o método.")}`}
+                href="https://wa.me/5511994760149?text=William%2C%20fiz%20o%20quiz%20e%20quero%20aprender%20trabalhar%20com%20alho."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group relative inline-flex items-center justify-center px-8 py-5 font-bold text-white transition-all duration-200 bg-emerald-600 rounded-2xl focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-emerald-600 hover:bg-emerald-700 w-full shadow-xl shadow-emerald-200"
